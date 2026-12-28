@@ -1,4 +1,4 @@
-﻿# AuthTrace
+# AuthTrace
 
 **Evidence-first SSO troubleshooting and authentication-flow diagnosis.**
 
@@ -6,7 +6,7 @@ AuthTrace is an engineering project designed to help IAM engineers investigate a
 
 Instead of treating every HTTP error or incomplete trace as a confirmed authentication failure, AuthTrace aims to reconstruct the observed flow, identify evidence-supported problems, and explain when the available evidence is insufficient.
 
-> **Project status:** Active development Ã¢â‚¬â€ Phase 175 baseline. This is a technical portfolio project, not a production-certified commercial service.
+> **Project status:** Active development - Phase 175 baseline. This is a technical portfolio project, not a production-certified commercial service.
 
 ## The problem
 
@@ -133,10 +133,10 @@ Product screenshots will be added here as the public showcase is prepared.
 
 ```text
 AuthTrace-Public/
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ README.md
-Ã¢â€Å“Ã¢â€â‚¬Ã¢â€â‚¬ docs/
-Ã¢â€â€š   Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ architecture.md
-Ã¢â€â€Ã¢â€â‚¬Ã¢â€â‚¬ screenshots/
+|-- README.md
+|-- docs/
+|   `-- architecture.md
+`-- screenshots/
 ```
 
 This repository is a curated public portfolio and documentation project. The full development repository is maintained separately.
